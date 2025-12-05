@@ -1,0 +1,5 @@
+{
+  "name": "RedEye Trader",
+  "description": "Advanced AI-powered futures trading simulator using real-time Binance data and Gemini 2.5 Flash for market analysis.",
+  "requestFramePermissions": []
+}
